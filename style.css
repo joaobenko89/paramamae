@@ -1,0 +1,23 @@
+body {
+    background-color: rgb(192, 154, 228);
+    font-size: medium;
+    font-family: 'Courier New', Courier, monospace;
+    font-style: oblique;
+    
+}
+
+.coracao {
+    background-color: rgb(124, 6, 6);
+    color: snow;
+    border: 50px auto;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100lvh;
+    text-align: center;
+}
+h1 {   
+    background-color: black;
+    color: aquamarine;
+}
